@@ -1,0 +1,19 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gorilla: Money Tracker LK · Support</title><link rel="stylesheet" href="style.css"><link rel="icon" href="icon.png"></head>
+<body><main>
+<header><img src="icon.png" alt="Gorilla app icon"><div><h1>Gorilla: Money Tracker <em>LK</em></h1><nav><a href="./">Support</a><a href="privacy.html">Privacy policy</a></nav></div></header>
+<p>A free, private spend tracker for Sri Lanka. Gorilla reads your bank SMS on your iPhone, sorts them into categories, keeps budgets that update themselves and shows monthly insights. No accounts, no servers.</p>
+<div class="card"><h2 style="margin-top:0">Contact</h2><p>Questions, bugs or a bank SMS that wasn't picked up? Email <a href="mailto:chathushkarodrigo@gmail.com">chathushkarodrigo@gmail.com</a>. If an SMS wasn't recognised, paste the message with your card number and balance removed.</p></div>
+<h2>Set up auto-tracking</h2>
+<ol>
+<li>In Gorilla, open <b>Auto-track</b> and tap <b>Add the Gorilla SMS shortcut</b>, then <b>Add Shortcut</b> in Shortcuts.</li>
+<li>Tap <b>Test my setup</b> and choose <b>Allow</b> when Shortcuts asks. Without this, automations can't hand messages to Gorilla.</li>
+<li>In Shortcuts, go to <b>Automation › + › Message</b>, set <i>Message Contains</i> to <code>Rs</code>, choose <b>Run Immediately</b>, and pick <b>Gorilla SMS</b>. Repeat for <code>LKR</code>, <code>USD</code> and <code>card</code>.</li>
+</ol>
+<h2>Common questions</h2>
+<p><b>Nothing is being tracked.</b> Open Auto-track and check "Last message from Shortcuts". If it says the message arrived empty, open the automation, tap the <i>Run Gorilla SMS</i> action and set its input to <b>Shortcut Input</b>. If you replaced the shortcut, run <b>Test my setup</b> again.</p>
+<p><b>No automation?</b> Use <b>Paste</b> on Home, or share an SMS to Gorilla SMS.</p>
+<p><b>Does Gorilla see my bank login?</b> No. It only reads the text of SMS that Shortcuts passes to it, on your iPhone. OTP codes and promotions are ignored.</p>
+<p><b>Backups.</b> Settings › Backup saves a JSON file you can keep in Files and restore later. Deleting the app deletes your data.</p>
+<footer>Not affiliated with any bank.</footer>
+</main></body></html>
